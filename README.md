@@ -181,4 +181,5 @@ git commit --no-verify -m "message"
 
 ## Further reading
 
-See [docs/API_SETUP_GUIDE.md](docs/API_SETUP_GUIDE.md) for the full step-by-step setup guide, troubleshooting, and next steps.
+- [docs/API_SETUP_GUIDE.md](docs/API_SETUP_GUIDE.md) — full step-by-step setup guide and troubleshooting  
+- [docs/BACKEND_ROADMAP.md](docs/BACKEND_ROADMAP.md) — phased plan until the API is frontend-ready
